@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearing Test</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="heading">Hearing Test</h1>
+        <p>Click a button to play a sound and indicate whether you can hear it.</p>
+        
+        <div id="test-area">
+            <button onclick="startTest('left')">Test Left Ear</button>
+            <button onclick="startTest('right')">Test Right Ear</button>
+        </div>
+        
+        <button id="submitResults">Submit Results</button>
+        <button id="showResults">Show Results</button>
+        <button id="plotButton">Show Hearing Test Plot</button>
+        <button id="resetButton">Reset</button>
+        
+        <div id="recommendations"></div>
+        <img id="plotImage" src="" alt="Hearing Test Plot" style="display: none; width: 600px; height: 400px;">
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
